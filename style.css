@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1e1e2f, #2b2b45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.app-container {
+    background: white;
+    width: 95%;
+    max-width: 1000px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+#calendar {
+    margin-top: 20px;
+}
+
+/* Personalización FullCalendar */
+
+.fc-toolbar-title {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.fc-button {
+    background-color: #5c67f2 !important;
+    border: none !important;
+    border-radius: 8px !important;
+}
+
+.fc-daygrid-event {
+    background-color: #ff6b81 !important;
+    border: none !important;
+    border-radius: 6px !important;
+}
